@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "CapturはCaptursであなたを録画するためにカメラを使用します。";
+NSMicrophoneUsageDescription = "CapturはCaptursであなたの声を録音するためにマイクを使用します。";
+NSScreenCaptureUsageDescription = "CapturはCaptursを作成するために画面を録画します。";

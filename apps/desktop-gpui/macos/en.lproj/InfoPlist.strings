@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "Captur uses your camera to record you in your Capturs";
+NSMicrophoneUsageDescription = "Captur uses your microphone to record you in your Capturs";
+NSScreenCaptureUsageDescription = "Captur captures your screen as part of recording your Capturs";

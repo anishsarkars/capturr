@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "Captur usa tu cámara para grabarte en tus Caps.";
+NSMicrophoneUsageDescription = "Captur usa tu micrófono para grabarte en tus Caps.";
+NSScreenCaptureUsageDescription = "Captur graba tu pantalla para crear tus Caps.";
